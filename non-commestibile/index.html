@@ -1,0 +1,256 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-6691VR638F"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag("js",new Date());(function(){var n=0,q=location.search;try{if(/[?&]noncontarmi=1/.test(q))localStorage.setItem("noncontarmi","1");if(/[?&]noncontarmi=0/.test(q))localStorage.removeItem("noncontarmi");n=localStorage.getItem("noncontarmi")}catch(e){}gtag("config","G-6691VR638F",n?{traffic_type:"internal"}:{});if(/[?&]noncontarmi=[01]/.test(q))addEventListener("DOMContentLoaded",function(){var d=document.createElement("div");d.textContent=n?"Fatto: da questo browser le tue visite non vengono più contate.":"Da questo browser le tue visite tornano a essere contate.";d.style.cssText="position:fixed;left:50%;bottom:24px;transform:translateX(-50%);background:#1d2a3a;color:#fff;padding:12px 18px;border-radius:10px;font:15px/1.4 system-ui,sans-serif;z-index:2147483647;max-width:90vw;text-align:center";document.body.appendChild(d);setTimeout(function(){d.remove()},7000)})})();</script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Non commestibile, Luca Scainelli</title>
+<meta name="description" content="Giacche, persone e altre cose che Luca Scainelli non assaggia.">
+<link rel="canonical" href="https://luca-scainelli.it/non-commestibile/">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="it_IT">
+<meta property="og:url" content="https://luca-scainelli.it/non-commestibile/">
+<meta property="og:title" content="Non commestibile">
+<meta property="og:description" content="Giacche, persone e altre cose che non assaggio.">
+<meta property="og:image" content="https://luca-scainelli.it/non-commestibile/img/anteprima-social.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Non commestibile: Luca Scainelli composto a fasce, testa, giacca e calzino">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#f4de2b">
+<link rel="icon" href="../img/occhiali.svg" type="image/svg+xml">
+<link rel="preload" href="../font/grenze-gotisch-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+<style>
+@font-face{font-family:"Grenze Gotisch";src:url(../font/grenze-gotisch-latin-wght-normal.woff2) format("woff2");font-weight:100 900;font-display:swap}
+@font-face{font-family:Grenze;src:url(../font/grenze-latin-400-normal.woff2) format("woff2");font-weight:400;font-display:swap}
+@font-face{font-family:Grenze;src:url(../font/grenze-latin-400-italic.woff2) format("woff2");font-weight:400;font-style:italic;font-display:swap}
+@font-face{font-family:Grenze;src:url(../font/grenze-latin-600-normal.woff2) format("woff2");font-weight:600;font-display:swap}
+
+/* I colori sono quelli dei vestiti: camicia, fazzoletto, occhiali turchesi, bici lilla */
+:root{color-scheme:dark;--ink:#1b0d13;--giallo:#f4de2b;--rosa:#ff64ab;--turchese:#22bccb;--arancio:#ff8a1f;--lilla:#b9a2ea;--verde:#5cc24d;--aglio:#f5ecd8;
+  --lato:max(5vw,20px);--gotico:"Grenze Gotisch",Georgia,serif}
+*{box-sizing:border-box;min-width:0;margin:0}
+body{background:var(--ink);color:var(--aglio);font:20px/1.5 Grenze,Georgia,serif;overflow-x:clip}
+img,svg{display:block;max-width:100%;height:auto}
+a{color:inherit;text-underline-offset:.18em;text-decoration-thickness:2px}
+button{appearance:none;border:0;background:none;color:inherit;font:inherit;padding:0;cursor:pointer}
+:focus-visible{outline:4px solid var(--aglio);outline-offset:-6px}
+h1,h2,h3{font-family:var(--gotico);line-height:.95;text-wrap:balance}
+.dentro{max-width:1240px;margin-inline:auto}
+
+/* Apertura: testa, giacca, calzini. Ogni fascia si cambia da sola */
+.luca{position:relative;color:var(--ink)}
+.torna{position:absolute;z-index:3;top:14px;left:var(--lato);display:flex;align-items:center;gap:14px;min-height:44px;font-weight:600;text-decoration:none}
+.torna:hover{text-decoration:underline}
+.torna svg{width:66px}
+.fascia{position:relative;display:block;width:100%;height:max(200px,min(33.34svh,27vw));overflow:hidden;text-align:left;background:var(--c);transition:background-color .45s}
+.fascia b{position:absolute;left:var(--lato);bottom:.04em;font:700 min(17vw,37svh)/.9 var(--gotico);letter-spacing:-.02em}
+.fascia img{position:absolute;top:0;left:73%;height:100%;width:auto;max-width:none;transform:translateX(-50%)}
+.fascia:first-child img{top:4%;height:96%}
+.solo{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+.spilla{position:absolute;z-index:3;right:var(--lato);bottom:calc(33.34% - 58px);width:116px;height:116px;border-radius:50%;background:var(--ink);color:var(--giallo);font:600 25px/1 var(--gotico);border:5px solid var(--aglio);box-shadow:0 5px 0 #0005;transform:rotate(-9deg);transition:transform .25s}
+.spilla:hover{transform:rotate(7deg) scale(1.07)}
+
+/* Sottotitolo ed etichette */
+.dico{padding:clamp(34px,5vw,72px) var(--lato) clamp(90px,11vw,170px)}
+.dico p{font:600 clamp(34px,5.4vw,76px)/1 var(--gotico);max-width:15em;text-wrap:balance}
+.filtri{display:flex;flex-wrap:wrap;gap:10px;margin-top:clamp(24px,3vw,40px)}
+.filtri button{min-height:48px;padding:6px 20px 8px;border-radius:30px;background:var(--b);color:var(--ink);font-weight:600;font-size:21px}
+.filtri button[aria-pressed=false]{background:none;color:var(--aglio);box-shadow:inset 0 0 0 3px var(--b)}
+.filtri button[aria-pressed=false]:hover{background:var(--b);color:var(--ink)}
+
+/* Schede: una sola sta larga; da due in su si mettono in griglia. Ogni scheda ha il colore del suo capo */
+.griglia{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,400px),1fr));row-gap:clamp(70px,9vw,130px)}
+.scheda{position:relative;background:var(--c);color:var(--ink);padding:0 var(--lato) 48px;scroll-margin-top:80px}
+.scheda[hidden]{display:none}
+.scheda :focus-visible{outline-color:var(--ink)}
+.scheda .foto{position:relative;margin-top:-70px}
+.scheda .foto img{position:relative;width:100%;max-width:560px;margin-inline:auto}
+/* la fila di puntini, come sulla giacca */
+.punti{height:12px;background:radial-gradient(circle,var(--ink) 5px,#0000 5.6px) 0 0/34px 12px repeat-x;margin-bottom:26px}
+.numero{display:flex;align-items:flex-end;gap:16px;font-weight:600;font-size:22px;line-height:1.1}
+.numero b{font:700 clamp(110px,13vw,170px)/.72 var(--gotico);color:#fff;-webkit-text-stroke:10px var(--ink);paint-order:stroke fill;padding-left:5px}
+.scheda h2{font-size:clamp(46px,5vw,60px);font-weight:700;margin:6px 0 10px}
+.da{font-style:italic;font-size:22px}
+.storia{margin-top:20px;font-size:22px;line-height:1.42;max-width:31em}
+.storia p+p{margin-top:.5em}
+.stata{margin-top:22px;max-width:31em}
+@media(min-width:1000px){
+  .scheda:only-child{grid-column:1/-1;padding-bottom:0}
+  .scheda:only-child .dentro{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,6fr);gap:clamp(20px,4vw,60px);align-items:end}
+  .scheda:only-child .foto{margin-top:clamp(-130px,-9vw,-70px)}
+  .scheda:only-child .foto img{max-width:none;width:117%;margin-left:-16%}
+  .scheda:only-child .testo{position:relative;padding-block:clamp(40px,6vw,84px)}
+  .scheda:only-child h2{font-size:clamp(54px,7.4vw,104px);line-height:.86;margin:10px 0 18px}
+}
+.vuoto{padding:0 var(--lato) clamp(80px,12vw,160px);font:600 clamp(30px,4vw,54px)/1 var(--gotico);color:var(--rosa)}
+
+/* Senza numero: tutto a filo, come una coperta di toppe */
+.toppe{background:var(--rosa);color:var(--ink);padding-top:clamp(48px,7vw,100px)}
+.toppe .dentro{padding:0 var(--lato) clamp(30px,4vw,56px);max-width:calc(1240px + 10vw)}
+.toppe h2{font-size:clamp(50px,9vw,132px);font-weight:700;line-height:.86}
+.toppe p{font-size:clamp(22px,2vw,27px);line-height:1.3;margin-top:18px;max-width:28em}
+.mosaico{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));grid-auto-rows:16.667vw;grid-auto-flow:dense}
+.mosaico div{overflow:hidden;background:var(--c);grid-area:span var(--r,1)/span var(--l,1)}
+.mosaico img{width:100%;height:100%;object-fit:cover;object-position:var(--o,50% 50%);transition:transform .5s cubic-bezier(.2,.7,.2,1)}
+.mosaico div:hover img{transform:scale(1.06) rotate(-1.5deg)}
+.mosaico .ritaglio img{object-fit:contain;object-position:50% 0;padding-inline:8%}
+
+footer{padding:clamp(48px,7vw,100px) var(--lato) 28px;text-align:center}
+.occhiali{width:min(900px,100%);margin-inline:auto}
+.occhiali text{font:700 62px var(--gotico);text-anchor:middle;fill:var(--ink)}
+.occhiali .lente{transition:fill .25s}
+.occhiali a:hover .lente,.occhiali a:focus-visible .lente{fill:var(--aglio)}
+.fondo{display:flex;flex-wrap:wrap;gap:6px 32px;justify-content:space-between;align-items:center;margin-top:44px;font-size:18px;text-align:left}
+.fondo a{padding:10px 0;font-weight:600}
+.fondo img{width:126px;height:20px;filter:invert(1)}
+
+@media(max-width:999px){
+  .luca{padding-top:62px;background:var(--giallo)}
+  .torna{top:8px}
+  .luca h1{position:static;width:auto;height:auto;clip-path:none;padding:0 var(--lato) 14px;font-size:18.2vw;font-weight:700;line-height:.76;letter-spacing:-.02em}
+  .fascia{height:max(150px,min(23svh,54vw))}
+  .fascia b{display:none}
+  .fascia img{left:50%}
+  .spilla{width:96px;height:96px;font-size:21px;right:14px;bottom:14px}
+  .mosaico{grid-template-columns:repeat(3,minmax(0,1fr));grid-auto-rows:33.334vw}
+  .scheda{padding-bottom:56px}
+  .fondo{justify-content:center}
+}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}}
+</style>
+</head>
+<body>
+<main>
+<section class="luca" aria-label="Luca da comporre: testa, giacca, calzini">
+  <a class="torna" href="https://luca-scainelli.it/">
+    <svg viewBox="0 0 120 50" fill="none" stroke="#1b0d13" stroke-width="7" aria-hidden="true"><path d="M6 7h108M2 18h14M104 18h14"/><circle cx="35" cy="27" r="19"/><circle cx="85" cy="27" r="19"/></svg>
+    Luca Scainelli</a>
+  <h1 class="solo">Non commestibile</h1>
+  <div class="corpo">
+    <button type="button" class="fascia" data-t="testa" aria-label="Cambia testa" style="--c:var(--turchese)"><b aria-hidden="true">Non</b><img src="img/testa-1.webp" alt="" fetchpriority="high"></button>
+    <button type="button" class="fascia" data-t="giacca" aria-label="Cambia giacca" style="--c:var(--giallo)"><b aria-hidden="true">comme</b><img src="img/giacca-1.webp" alt=""></button>
+    <button type="button" class="fascia" data-t="calza" aria-label="Cambia calzino" style="--c:var(--rosa)"><b aria-hidden="true">stibile</b><img src="img/calza-1.webp" alt=""></button>
+  </div>
+  <button type="button" class="spilla" id="cambiati">Cambiati</button>
+</section>
+
+<section class="dico"><div class="dentro">
+  <p>Giacche, persone e altre cose che non assaggio.</p>
+  <div class="filtri" role="group" aria-label="Scegli cosa vedere">
+    <button type="button" data-f="" aria-pressed="true" style="--b:var(--giallo)">Tutto</button>
+    <button type="button" data-f="armadio" aria-pressed="false" style="--b:var(--rosa)">L’armadio</button>
+    <button type="button" data-f="incontri" aria-pressed="false" style="--b:var(--turchese)">Incontri</button>
+    <button type="button" data-f="posti" aria-pressed="false" style="--b:var(--arancio)">Posti e oggetti</button>
+  </div>
+</div></section>
+
+<section class="griglia" aria-label="Le schede">
+  <!-- Una scheda = un article. id="nN" e' l'indirizzo: /non-commestibile/#n1. data-e: armadio, incontri, posti. --c: il colore del capo -->
+  <article class="scheda" id="n1" data-e="armadio" style="--c:var(--giallo)"><div class="dentro">
+    <div class="foto"><img src="img/n1-pac-man.webp" width="1200" height="1488" loading="lazy" alt="Luca con la giacca di Pac-Man, camicia e occhiali gialli, le dita puntate sulla coppola"></div>
+    <div class="testo">
+      <div class="punti"></div>
+      <p class="numero"><b><span class="solo">N. </span>1</b> L’armadio</p>
+      <h2>La giacca di Pac-Man</h2>
+      <p class="da">Provenienza: un negozio di Berlino.</p>
+      <div class="storia">
+        <p>A Pac-Man ero un campioncino in erba: passavo i pomeriggi a districarmi nel labirinto.</p>
+        <p>Anni dopo il labirinto l’ho trovato in un negozio di Berlino, e me lo sono messo addosso.</p>
+        <p>Per strada la gente si divide in due. Alcuni fanno finta di nulla. Altri mi fermano, mi stringono la mano e mi danno una pacca sulla spalla.</p>
+        <p>I fantasmini, per ora, non mi hanno preso.</p>
+      </div>
+      <p class="stata"><b>Dove è stata:</b> assaggi di formaggi e di vino, ristoranti, teatro. E sul libro “Errante del gusto”.</p>
+    </div>
+  </div></article>
+</section>
+<p class="vuoto" role="status" hidden>Qui ancora niente.</p>
+
+<section class="toppe">
+  <div class="dentro">
+    <h2>Ancora senza numero</h2>
+    <p>Per avere un numero ci vuole una storia. Questi aspettano il loro turno.</p>
+  </div>
+  <div class="mosaico">
+    <div style="--c:var(--ink);--l:2;--r:3;--o:50% 60%"><img src="img/m-bici.webp" loading="lazy" alt="Luca con la giacca di Pac-Man su una bicicletta lilla, il cestino pieno di foglie"></div>
+    <div style="--c:var(--ink);--l:1;--r:2"><img src="img/m-calza-2.webp" loading="lazy" alt="Calzino azzurro con i conigli"></div>
+    <div style="--c:var(--ink);--l:3;--r:2;--o:50% 50%"><img src="img/m-monnalisa.webp" loading="lazy" alt="Luca di spalle dipinge i baffi a una Gioconda col cappello rosso, davanti alle montagne"></div>
+    <div style="--c:var(--ink);--l:1;--r:1;--o:55% 42%"><img src="img/m-spilla-2.webp" loading="lazy" alt="Spilla a forma di statua antica con gli occhiali 3D"></div>
+    <div class=ritaglio style="--c:var(--giallo);--l:1;--r:1"><img src="img/calza-3.webp" loading="lazy" alt="Calzino con un pupazzo dai capelli rossi"></div>
+    <div style="--c:var(--ink);--l:1;--r:1;--o:30% 50%"><img src="img/m-spilla-3.webp" loading="lazy" alt="Spilla da fumetto su una giacca a quadri"></div>
+    <div class=ritaglio style="--c:var(--verde);--l:1;--r:1"><img src="img/calza-6.webp" loading="lazy" alt="Calzino con un cavernicolo in cravatta"></div>
+    <div style="--c:var(--ink);--l:2;--r:2;--o:50% 40%"><img src="img/m-poltrona.webp" loading="lazy" alt="Luca con la giacca a personaggi, accavallato su una poltroncina"></div>
+    <div style="--c:var(--ink);--l:1;--r:2"><img src="img/m-calza-1.webp" loading="lazy" alt="Calzino verde e nero con uno scheletro"></div>
+    <div style="--c:var(--ink);--l:1;--r:2"><img src="img/m-spilla-1.webp" loading="lazy" alt="Spilla con un bambino dal cappello verde e fazzoletto di seta verde acqua"></div>
+    <div style="--c:var(--ink);--l:2;--r:2;--o:50% 40%"><img src="img/m-pantaloni.webp" loading="lazy" alt="Luca accovacciato: cappello di pelle e pantaloni a disegni geometrici"></div>
+    <div style="--c:var(--ink);--l:2;--r:2"><img src="img/m-armadio.webp" loading="lazy" alt="Dall’armadio: cappello nero, giacca a quadri, cravatta e scarpe di cuoio"></div>
+    <div style="--c:var(--ink);--l:1;--r:2"><img src="img/m-calza-3.webp" loading="lazy" alt="Calzino con un papero mascherato"></div>
+    <div style="--c:var(--ink);--l:1;--r:2;--o:50% 20%"><img src="img/m-velluto.webp" loading="lazy" alt="Luca sulle scale con pantaloni di velluto verde"></div>
+    <div style="--c:var(--ink);--l:1;--r:2;--o:50% 60%"><img src="img/m-blocchi.webp" loading="lazy" alt="Giacca a blocchi di tutti i colori allo specchio"></div>
+    <div style="--c:var(--ink);--l:1;--r:2"><img src="img/m-calza-4.webp" loading="lazy" alt="Calzino verde con un omino giallo che spunta dal cespuglio"></div>
+  </div>
+</section>
+</main>
+
+<footer><div class="dentro">
+  <svg class="occhiali" viewBox="0 0 1060 470" role="group" aria-label="Occhiali gialli: una lente porta a Facebook, l’altra a Instagram">
+    <a href="https://www.facebook.com/lucascainelli.guru"><circle class="lente" cx="285" cy="262" r="180" fill="#22bccb"/><text x="285" y="280">Facebook</text></a>
+    <a href="https://www.instagram.com/lucascainelli1/"><circle class="lente" cx="775" cy="262" r="180" fill="#ff64ab"/><text x="775" y="280">Instagram</text></a>
+    <g fill="none" stroke="#f4de2b" stroke-width="32" pointer-events="none"><circle cx="285" cy="262" r="186"/><circle cx="775" cy="262" r="186"/></g>
+    <g fill="#f4de2b" pointer-events="none"><path d="M70 22h920v34H70z"/><path d="M2 150h118v36H2zM940 150h118v36H940z"/><path d="M268 40h34v50h-34zM758 40h34v50h-34z"/></g>
+  </svg>
+  <div class="fondo"><a href="https://luca-scainelli.it/">luca-scainelli.it</a><span>© 2027 Luca Scainelli</span><img src="../img/barbaric.svg" width="126" height="20" alt="Created by Barbaric"></div>
+</div></footer>
+
+<script>
+{
+  // Il titolo sta sempre nello schermo, anche se il telefono ingrandisce i caratteri
+  const h1=document.querySelector('h1'),adatta=()=>{
+    h1.style.fontSize='';if(getComputedStyle(h1).position==='absolute')return;
+    const r=document.createRange();r.selectNodeContents(h1);
+    const c=getComputedStyle(h1),largo=h1.clientWidth-parseFloat(c.paddingLeft)-parseFloat(c.paddingRight),testo=Math.max(...[...r.getClientRects()].map(x=>x.width));
+    if(testo>largo)h1.style.fontSize=parseFloat(c.fontSize)*largo/testo*.99+'px';
+  };
+  adatta();document.fonts.ready.then(adatta);addEventListener('resize',adatta);
+
+  // Il guardaroba. Per ogni pezzo: quante foto, e i colori di fondo che gli stanno bene
+  const G={testa:[['turchese','lilla'],['giallo','verde'],['lilla','turchese'],['arancio','rosa']],
+    giacca:[['giallo','lilla'],['lilla','giallo'],['rosa','turchese'],['arancio','verde']],
+    calza:[['rosa','turchese'],['arancio','lilla'],['giallo','lilla'],['verde','turchese'],['turchese','giallo'],['lilla','rosa']]};
+  const F=[...document.querySelectorAll('.fascia')],fermo=matchMedia('(prefers-reduced-motion:reduce)');
+  const st={testa:0,giacca:0,calza:0},col={testa:'turchese',giacca:'giallo',calza:'rosa'},src=(t,i)=>`img/${t}-${i+1}.webp`;
+  addEventListener('load',()=>{for(const t in G)G[t].forEach((_,i)=>new Image().src=src(t,i))});
+  const cambia=(f,i)=>{
+    const t=f.dataset.t,n=(i??st[t]+1)%G[t].length,usati=Object.keys(col).filter(k=>k!==t).map(k=>col[k]);
+    st[t]=n;col[t]=G[t][n].find(c=>!usati.includes(c))||Object.keys({giallo:1,rosa:1,turchese:1,lilla:1}).find(c=>!usati.includes(c));
+    const im=new Image();im.alt='';im.src=src(t,n);
+    const metti=()=>{
+      if(st[t]!==n)return;
+      f.style.setProperty('--c',`var(--${col[t]})`);
+      const v=[...f.querySelectorAll('img')];f.append(im);
+      if(fermo.matches){v.forEach(x=>x.remove());return}
+      const o={duration:420,easing:'cubic-bezier(.2,.8,.2,1)',fill:'backwards'},d=innerWidth*.6;
+      im.animate([{transform:`translateX(calc(-50% + ${d}px))`},{transform:'translateX(-50%)'}],o);
+      v.forEach(x=>{x.animate([{transform:'translateX(-50%)'},{transform:`translateX(calc(-50% - ${innerWidth}px))`}],{...o,easing:'ease-in',fill:'forwards'}).onfinish=()=>x.remove()});
+    };
+    im.decode().then(metti,()=>{});
+  };
+  // Finche' nessuno tocca, ogni tanto si cambia da solo
+  let giro=0,timer=fermo.matches?0:setInterval(()=>{if(scrollY<innerHeight*.7&&!document.hidden)cambia(F[giro++%3])},2600);
+  const basta=()=>clearInterval(timer);
+  F.forEach(f=>f.addEventListener('click',()=>{basta();cambia(f)}));
+  document.getElementById('cambiati').addEventListener('click',()=>{basta();F.forEach((f,k)=>setTimeout(()=>{
+    const n=G[f.dataset.t].length;cambia(f,st[f.dataset.t]+1+Math.floor(Math.random()*(n-1)))},k*110))});
+  document.querySelector('.luca').addEventListener('focusin',basta);
+
+  const b=[...document.querySelectorAll('.filtri button')],s=[...document.querySelectorAll('.scheda')],v=document.querySelector('.vuoto');
+  b.forEach(x=>x.addEventListener('click',()=>{
+    b.forEach(y=>y.setAttribute('aria-pressed',y===x));
+    s.forEach(c=>c.hidden=!!x.dataset.f&&c.dataset.e!==x.dataset.f);
+    v.hidden=s.some(c=>!c.hidden);
+  }));
+}
+</script>
+</body>
+</html>

@@ -61,7 +61,7 @@ h1,h2,h3{font-family:var(--gotico);line-height:.95;text-wrap:balance}
 .filtri button[aria-pressed=false]:hover{background:var(--b);color:var(--ink)}
 
 /* Schede: una sola sta larga; da due in su si mettono in griglia. Ogni scheda ha il colore del suo capo */
-.griglia{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,400px),1fr));row-gap:clamp(70px,9vw,130px)}
+.griglia{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,400px),1fr));row-gap:clamp(70px,9vw,130px)}
 .scheda{position:relative;background:var(--c);color:var(--ink);padding:0 var(--lato) 48px;scroll-margin-top:80px}
 .scheda[hidden]{display:none}
 .scheda :focus-visible{outline-color:var(--ink)}
@@ -77,12 +77,12 @@ h1,h2,h3{font-family:var(--gotico);line-height:.95;text-wrap:balance}
 .storia p+p{margin-top:.5em}
 .stata{margin-top:22px;max-width:31em}
 @media(min-width:1000px){
-  .scheda:only-child{grid-column:1/-1;padding-bottom:0}
-  .scheda:only-child .dentro{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,6fr);gap:clamp(20px,4vw,60px);align-items:end}
-  .scheda:only-child .foto{margin-top:clamp(-130px,-9vw,-70px)}
-  .scheda:only-child .foto img{max-width:none;width:117%;margin-left:-16%}
-  .scheda:only-child .testo{position:relative;padding-block:clamp(40px,6vw,84px)}
-  .scheda:only-child h2{font-size:clamp(54px,7.4vw,104px);line-height:.86;margin:10px 0 18px}
+  .una .scheda{grid-column:1/-1;padding-bottom:0}
+  .una .scheda .dentro{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,6fr);gap:clamp(20px,4vw,60px);align-items:end}
+  .una .scheda .foto{margin-top:clamp(-130px,-9vw,-70px)}
+  .una .scheda .foto img{max-width:none;width:117%;margin-left:-16%}
+  .una .scheda .testo{position:relative;padding-block:clamp(40px,6vw,84px)}
+  .una .scheda h2{font-size:clamp(54px,7.4vw,104px);line-height:.86;margin:10px 0 18px}
 }
 .vuoto{padding:0 var(--lato) clamp(80px,12vw,160px);font:600 clamp(30px,4vw,54px)/1 var(--gotico);color:var(--rosa)}
 
@@ -146,7 +146,7 @@ footer{padding:clamp(48px,7vw,100px) var(--lato) 28px;text-align:center}
   </div>
 </div></section>
 
-<section class="griglia" aria-label="Le schede">
+<section class="griglia" id="griglia" aria-label="Le schede">
   <!-- Una scheda = un article. id="nN" e' l'indirizzo: /non-commestibile/#n1. data-e: armadio, incontri, posti. --c: il colore del capo -->
   <article class="scheda" id="n1" data-e="armadio" style="--c:var(--giallo)"><div class="dentro">
     <div class="foto"><img src="img/n1-pac-man.webp" width="1200" height="1488" loading="lazy" alt="Luca con la giacca di Pac-Man, camicia e occhiali gialli, le dita puntate sulla coppola"></div>
@@ -164,6 +164,22 @@ footer{padding:clamp(48px,7vw,100px) var(--lato) 28px;text-align:center}
       <p class="stata"><b>Dove è stata:</b> assaggi di formaggi e di vino, ristoranti, teatro. E sul libro “Errante del gusto”.</p>
     </div>
   </div></article>
+  <article class="scheda" id="n2" data-e="posti" style="--c:var(--lilla)"><div class="dentro">
+    <div class="foto"><img src="img/m-bici.webp" width="900" height="1200" loading="lazy" alt="Luca in giardino, in sella a una bicicletta lilla con il cestino pieno di foglie"></div>
+    <div class="testo">
+      <div class="punti"></div>
+      <p class="numero"><b><span class="solo">N. </span>2</b> Posti e oggetti</p>
+      <h2>La bici lilla</h2>
+      <p class="da">Provenienza: una cantina.</p>
+      <div class="storia">
+        <p>Stava in cantina e doveva finire in discarica.</p>
+        <p>Ho voluto darle un’altra possibilità: l’ho colorata di lilla e l’ho messa in giardino.</p>
+        <p>Non va da nessuna parte. È lì per dare movimento.</p>
+        <p>Da quando è ferma, non l’ha più buttata nessuno.</p>
+      </div>
+      <p class="stata"><b>Dove è stata:</b> in cantina, quasi in discarica, in giardino.</p>
+    </div>
+  </div></article>
 </section>
 <p class="vuoto" role="status" hidden>Qui ancora niente.</p>
 
@@ -173,7 +189,6 @@ footer{padding:clamp(48px,7vw,100px) var(--lato) 28px;text-align:center}
     <p>Per avere un numero ci vuole una storia. Questi aspettano il loro turno.</p>
   </div>
   <div class="mosaico">
-    <div style="--c:var(--ink);--l:2;--r:3;--o:50% 60%"><img src="img/m-bici.webp" loading="lazy" alt="Luca con la giacca di Pac-Man su una bicicletta lilla, il cestino pieno di foglie"></div>
     <div style="--c:var(--ink);--l:1;--r:2"><img src="img/m-calza-2.webp" loading="lazy" alt="Calzino azzurro con i conigli"></div>
     <div style="--c:var(--ink);--l:3;--r:2;--o:50% 50%"><img src="img/m-monnalisa.webp" loading="lazy" alt="Luca di spalle dipinge i baffi a una Gioconda col cappello rosso, davanti alle montagne"></div>
     <div style="--c:var(--ink);--l:1;--r:1;--o:55% 42%"><img src="img/m-spilla-2.webp" loading="lazy" alt="Spilla a forma di statua antica con gli occhiali 3D"></div>
@@ -249,6 +264,7 @@ footer{padding:clamp(48px,7vw,100px) var(--lato) 28px;text-align:center}
     b.forEach(y=>y.setAttribute('aria-pressed',y===x));
     s.forEach(c=>c.hidden=!!x.dataset.f&&c.dataset.e!==x.dataset.f);
     v.hidden=s.some(c=>!c.hidden);
+    document.getElementById('griglia').classList.toggle('una',s.filter(c=>!c.hidden).length===1);
   }));
 }
 </script>
